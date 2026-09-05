@@ -1,5 +1,5 @@
 <div align="center">
- <img src="assets/snake.svg" alt="Contribution Snake" />
+ <img src="snake.svg" alt="Contribution Snake" width="880" />
 </p>
   
 # Hi, I'm Alexandre Menezes 👋
