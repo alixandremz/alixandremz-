@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 About Me
 
-Full Stack Developer with experience building complete applications, from the database to the user interface. I work mainly with **Java/Spring Boot** on the back-end and **Angular** on the front-end, with solid foundations in relational database design and Python automation.
+I'm an **Information Systems** undergraduate student at a **Brazilian Federal Institute (IF)**. I love studying technology and constantly learning new things — I'm a fast learner and thrive when collaborating with a team. 
 
 - 🔭 Currently building REST APIs with **Spring Boot**
 - 🗄️ Database design and optimization with **MySQL** and **PostgreSQL**
