@@ -1,7 +1,9 @@
 <div align="center">
+ <img src="assets/snake.svg" alt="Contribution Snake" />
+</p>
   
 # Hi, I'm Alexandre Menezes 👋
-### Full Stack Developer | Java · Spring Boot · Angular
+### Information Systems Major | Java · Spring Boot · Angular
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandre-menezes-1135a33a1/)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:alexandremenezes.contato@gmail.com)
